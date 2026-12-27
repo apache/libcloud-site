@@ -18,7 +18,7 @@ organizations which are using Libcloud.
 **Name:** mist.io  
 **Website:** [https://github.com/mistio/mist.io](https://github.com/mistio/mist.io)  
 **Description:** Mist.io is an open source software and a hosted service that
-helps you manage and monitor your servers across several cloud from any web
+helps you manage and monitor your servers across several clouds from any web
 device.  
 
 **Name:** Dewpoint  

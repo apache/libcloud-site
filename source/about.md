@@ -11,7 +11,7 @@ service providers using a unified API. It was created to make it easy for
 developers to build products that work between any of the services that it
 supports.
 
-Resource you can manage with Libcloud are divided in the following categories:
+Resources you can manage with Libcloud are divided in the following categories:
 
 * Cloud Servers and Block Storage - services such as Amazon EC2 and Rackspace
   CloudServers
@@ -36,11 +36,11 @@ Later that year, the project joined Apache Incubator. In May of 2011,
 the project graduated from the incubator to a top level project.
 
 For a full timeline of the events and other important dates, please see the
-"Important Milestones and Dates" section bellow.
+"Important Milestones and Dates" section below.
 
 ## Supported Python Versions
 
-Libcloud supports the following Python version:
+Libcloud supports the following Python versions:
 
 * Python 3.7 (since 2.5.0)
 * Python 3.8 (since 2.7.0)
@@ -82,7 +82,7 @@ possible.
 As noted above, Libcloud is a Python library.
 
 If you are looking for a similar library for a different language, you should
-have a look at some of the libraries listed bellow:
+have a look at some of the libraries listed below:
 
 * [Apache Jclouds][10] - Java
 * [Apache Deltacloud][13] - Ruby, HTTP
@@ -90,7 +90,7 @@ have a look at some of the libraries listed bellow:
 * [pkgcloud][12] - Node.js
 * [elibloud][22] - Erlang (Erlang wrapper around Libcloud)
 
-If you feel adventures, you should also have a look at [Libcloud REST][20], a
+If you feel adventurous, you should also have a look at [Libcloud REST][20], a
 [Google Summer of Code 2012][21] project which exposes most of the Libcloud
 functionality over HTTP.
 

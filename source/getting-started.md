@@ -39,7 +39,7 @@ doing.
 This section describes a standard work-flow which you follow when working
 with Libcloud drivers.
 
-Code snippet bellow use compute API as an example, but exactly the same
+Code snippet below uses compute API as an example, but exactly the same
 work-flow is followed also when working with other APIs.
 
 1.. Obtain reference to the provider driver
