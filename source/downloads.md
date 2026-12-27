@@ -36,7 +36,7 @@ Upgrade notes: [Click][12]
 
 You are strongly encouraged to verify those packages using the [Apache Libcloud
 developers KEYS][14]. You can find information on how to do that in the
-"Quick package verification guide" section bellow.
+"Quick package verification guide" section below.
 
 ## Distribution specific packages
 
@@ -103,7 +103,7 @@ Port name: `py-libcloud`
 Installation:
 
 {% highlight bash %}
-port installl py-libcloud
+port install py-libcloud
 {% endhighlight %}
 
 ### Anaconda (Linux, OS X, Windows)
@@ -133,7 +133,7 @@ pip install apache-libcloud
 
 Keep in mind that `pip install` command doesn't verify the package signatures,
 so if you are worried about that, you should manually download the package and
-verify the signature using the steps described bellow.
+verify the signature using the steps described below.
 
 ## Old releases
 

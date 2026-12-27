@@ -77,7 +77,7 @@ encouraged to upgrade to this version and set
 
 ## Reporting a Vulnerability
 
-_Please do <strong>not</strong> report security issues using our public Github instance. Use the private mailing list described bellow._
+_Please do <strong>not</strong> report security issues using our public Github instance. Use the private mailing list described below._
 
 If you believe you found a security issue or a vulnerability, please send a
 description of it to our private mailing list at
